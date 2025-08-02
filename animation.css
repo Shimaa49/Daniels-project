@@ -1,0 +1,14 @@
+@keyframes animation{
+    0%{content: " | ";}
+    2%{content: " D| ";}
+    4%{content: " Des| ";}
+    6%{content: " Desi| ";}
+    
+    8%{content: "Desig | ";}
+    10%{content: " Design| ";}
+    12%{content: " Designe| ";}
+    14%{content: " Designer| ";}
+  
+  }
+  
+ 
